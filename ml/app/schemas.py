@@ -1,5 +1,5 @@
 """Request and response shapes for the SatarkAI model service.
-
+ 
 The service is deliberately *only* the model. Feature engineering lives in
 TypeScript alongside the rule detectors (src/lib/detectors/features.ts), so
 there is one definition of "payment-to-progress gap" rather than two that can
