@@ -315,9 +315,6 @@ We would rather you read these from us than find them yourselves.
 <div align="center">
 <br>
 
-**Team Technoverse** · Smart India Hackathon 2026
-Problem Statement 26102 · MoSPI · Data Informatics & Innovation Division
-
 <sub>Reference portal — <a href="https://mplads.mospi.gov.in/digigov/dashboard.html">mplads.mospi.gov.in</a></sub>
 
 </div>
