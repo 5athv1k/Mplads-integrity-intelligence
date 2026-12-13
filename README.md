@@ -2,7 +2,6 @@
 
 <img src="docs/assets/banner.svg" alt="SatarkAI — AI-assisted anomaly, fraud and inefficiency detection for MPLADS. Team Technoverse, SIH 2026, PS 26102, MoSPI." width="100%">
 
-### Smart India Hackathon 2026 · Problem Statement **26102**
 **Ministry of Statistics and Programme Implementation** · Data Informatics & Innovation Division
 
 `Software` · `Smart Automation` · Team **Technoverse**
