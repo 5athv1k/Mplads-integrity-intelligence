@@ -4,7 +4,7 @@
 > [README](../README.md).
 
 
-**SatarkAI** · Team Technoverse · Smart India Hackathon 2026 · PS 26102 · MoSPI
+**SatarkAI** 
 
 AI-assisted monitoring for the Members of Parliament Local Area Development
 Scheme: it reads sanctions, expenditure, payment stages, evidence uploads and
